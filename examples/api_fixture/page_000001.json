@@ -1,0 +1,27 @@
+{
+  "request_cursor": "*",
+  "next_cursor": "demo-next",
+  "fetched_at_utc": "2026-01-01T00:00:00+00:00",
+  "stop_reason": "demo fixture",
+  "body": {
+    "response": {
+      "cursor": "demo-next",
+      "reviews": [
+        {
+          "recommendationid": "demo-a",
+          "language": "schinese",
+          "review": "农场经营很有趣，音乐也让我放松。",
+          "voted_up": true,
+          "timestamp_created": 1767225600
+        },
+        {
+          "recommendationid": "demo-b",
+          "language": "schinese",
+          "review": "联机时总是掉线，体验不太好。",
+          "voted_up": false,
+          "timestamp_created": 1767312000
+        }
+      ]
+    }
+  }
+}

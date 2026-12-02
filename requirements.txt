@@ -1,0 +1,4 @@
+requests>=2.31,<3
+snownlp==0.12.3
+opencc-python-reimplemented>=0.1.7,<1
+matplotlib>=3.7,<4
