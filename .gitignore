@@ -1,0 +1,10 @@
+# Steam responses and per-review outputs stay local.
+data/raw/
+data/processed/
+outputs/private/
+*.db
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
